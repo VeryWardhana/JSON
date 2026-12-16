@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Inventaris Barang</title>
+</head>
+<body>
+  <h1>Inventaris Barang </h1>
+
+  <h2>Bagian B — Pengolahan &amp; Analisis Data</h2>
+  <div>
+    <button onclick="b1_namaKodeHarga()">B1. Nama, Kode, Harga</button>
+    <button onclick="b2_stokKurang20()">B2. Stok &lt; 20</button>
+    <button onclick="b3_jenisElektronik()">B3. Jenis Elektronik</button>
+    <button onclick="b4_harga200rbStok10()">B4. Harga &gt; 200rb &amp; Stok &gt; 10</button>
+    <button onclick="b5_barangSupplierKota()">B5. Barang &amp; Supplier</button>
+    <button onclick="b6_totalStok()">B6. Total Stok</button>
+    <button onclick="b7_nilaiInventaris()">B7. Nilai Inventaris</button>
+    <button onclick="b8_termahalTermurah()">B8. Termahal &amp; Termurah</button>
+    <button onclick="b9_urutHargaDesc()">B9. Urut Harga (Tinggi-Rendah)</button>
+    <button onclick="b10_gudangTertentu('GD-B')">B10. Gudang GD-B</button>
+  </div>
+
+  <h2>Bagian C — Manipulasi Data</h2>
+  <div>
+    <button onclick="c1_tambah007()">C1. Tambah 007</button>
+    <button onclick="c2_ubahHarga003()">C2. Ubah Harga 003</button>
+    <button onclick="c3_tambahKategori004()">C3. Tambah Kategori 004</button>
+    <button onclick="c4_ubahLokasi002()">C4. Ubah Lokasi 002</button>
+    <button onclick="c5_hapus005()">C5. Hapus 005</button>
+    <button onclick="c6_supplier007()">C6. Isi Supplier 007</button>
+    <button onclick="resetData()">Reset Data Awal</button>
+  </div>
+
+  <h2>Hasil Output</h2>
+  <pre id="output"></pre>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+{
+    "inventaris": {
+        "toko": {
+            "nama_toko": "Toko Barokah",
+            "alamat": "Jl. Prepedan No.48, Jakarta",
+            "tahun_berdiri": 2020
+        },
+        "daftar_barang": [
+            {
+                "kode": "001",
+                "jenis": "Pecah Belah",
+                "nama": "Gelas",
+                "harga": 20000,
+                "stok": 25,
+                "supplier": {
+                    "id": "SUP-01",
+                    "nama": "CV Kaca Indah",
+                    "kota_asal": "Jakarta"
+                },
+                "lokasi": {
+                    "kode_gudang": "GD-A",
+                    "nama_gudang": "Gudang Utama"
+                },
+                "Kategori": ["Perlengkapan Rumah", "Dapur"]
+            },
+             {
+                "kode": "002",
+                "jenis": "Kain",
+                "nama": "Songket",
+                "harga": 500000,
+                "stok": 10,
+                "supplier": {
+                    "id": "SUP-02",
+                    "nama": "PT Tenun Nusantara",
+                    "kota_asal": "Palembang"
+                },
+                "lokasi": {
+                    "kode_gudang": "GD-B",
+                    "nama_gudang": "Gudang Tekstil"
+                },
+                "Kategori": ["Busana Adat", "Kerajinan"]
+            },
+             {
+                "kode": "003",
+                "jenis": "Makanan",
+                "nama": "Kerupuk",
+                "harga": 50000,
+                "stok": 100,
+                "supplier": {
+                    "id": "SUP-03",
+                    "nama": "UD Renyah Gurih",
+                    "kota_asal": "Sidoarjo"
+                },
+                "lokasi": {
+                    "kode_gudang": "GD-C",
+                    "nama_gudang": "Gudang Kering"
+                },
+                "Kategori": ["Cemilan", "Oleh-oleh"]
+            },
+             {
+                "kode": "004",
+                "jenis": "Elektronik",
+                "nama": "Flashdisk",
+                "harga": 300000,
+                "stok": 15,
+                "supplier": {
+                    "id": "SUP-04",
+                    "nama": "PT Digital Maju",
+                    "kota_asal": "Jakarta"
+                },
+                "lokasi": {
+                    "kode_gudang": "GD-D",
+                    "nama_gudang": "Gudang Elektronik"
+                },
+                "Kategori": ["Penyimpanan Data"]
+            },
+             {
+                "kode": "005",
+                "jenis": "Elektronik",
+                "nama": "Keyboard",
+                "harga": 25000,
+                "stok": 20,
+                "supplier": {
+                    "id": "SUP-04",
+                    "nama": "PT Digital Maju",
+                    "kota_asal": "Jakarta"
+                },
+                "lokasi": {
+                    "kode_gudang": "GD-D",
+                    "nama_gudang": "Gudang Elektronik"
+                },
+                "Kategori": ["Komputer", "Periferal"]
+            },
+             {
+                "kode": "006",
+                "jenis": "Kain",
+                "nama": "Sarung",
+                "harga": 150000,
+                "stok": 30,
+                "supplier": {
+                    "id": "SUP-02",
+                    "nama": "PT Tenun Nusantara",
+                    "kota_asal": "Palembang"
+                },
+                "lokasi": {
+                    "kode_gudang": "GD-B",
+                    "nama_gudang": "Gudang Tekstil"
+                },
+                "Kategori": ["Busana Adat", "Sandang"]
+            }
+        ]
+    }
+}
